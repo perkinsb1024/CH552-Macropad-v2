@@ -7,4 +7,7 @@ import './styles/app.css';
 
 viewerMode.value = isLiveViewPath(location.pathname);
 if (viewerMode.value) document.title = 'Universal Macropad Live View';
-render(viewerMode.value ? <ProfileViewer /> : <App />, document.getElementById('app')!);
+const root = document.getElementById('app')!;
+// The mounted configurator includes the footer link served in the initial HTML.
+root.replaceChildren();
+render(viewerMode.value ? <ProfileViewer /> : <App />, root);

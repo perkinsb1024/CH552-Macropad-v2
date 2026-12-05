@@ -1150,6 +1150,12 @@ output {
   white-space: normal;
   overflow-wrap: anywhere;
 }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 12px;
+}
 .footer[data-wrapped="true"] {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

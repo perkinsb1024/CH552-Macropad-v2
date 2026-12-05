@@ -169,10 +169,10 @@ export function App() {
           <span class="footer-version">Config format v{FORMAT_VERSION}</span>
           <span class="footer-version">Transport v{TRANSPORT_VERSION}</span>
         </span>
-        <span>
+        <span class="footer-links">
           <a href={siteUrl('versions/')}>Older Firmware Configurators</a>
-          {' · '}
           <a href={siteUrl('webUploader/')}>Web-Based Firmware Uploader</a>
+          <a href="https://github.com/perkinsb1024/CH552-Macropad-v2" target="_blank" rel="noopener noreferrer">CH552 Macropad on GitHub</a>
         </span>
         <span class="muted">Profiles are saved and verified using the device's 128-byte persistent storage</span>
       </footer>
